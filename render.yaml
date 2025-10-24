@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: farmeo-rp-bot
+    env: node
+    plan: free
+    buildCommand: "npm ci"
+    startCommand: "npm start"
+    autoDeploy: true
+    envVars:
+      - key: DISCORD_TOKEN
+        sync: false
+      - key: CLIENT_ID
+        sync: false
+      - key: GUILD_ID
+        sync: false
+      - key: WELCOME_CHANNEL_ID
+        sync: false
+      - key: FAREWELL_CHANNEL_ID
+        sync: false
+      - key: BANLOG_CHANNEL_ID
+        sync: false
+      - key: BRAND_NAME
+        value: "Farmeo RP"
+      - key: WELCOME_IMAGE_URL
+        sync: false
+      - key: FAREWELL_IMAGE_URL
+        sync: false
